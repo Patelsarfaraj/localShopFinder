@@ -1,0 +1,7 @@
+{
+  "name": "Local Lens",
+  "description": "An intelligent shop finder that uses your location to find nearby businesses, provides detailed information, and recommends the best option based on ratings, proximity, and reviews.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
